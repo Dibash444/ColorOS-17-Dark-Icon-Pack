@@ -1,0 +1,29 @@
+# ColorOS 17 Dark Icon Pack · Ember Dark
+
+Ember Dark extends the **ColorOS 17 icon pack** to apps that still show bright or square icons when you switch to dark mode. It pairs familiar app logos with circular charcoal backgrounds so apps like ChatGPT, ixigo, PhonePe and myCAMS fit alongside Phone, Messages and Camera.
+
+![Ember Dark preview with circular dark icons for Play Store, GPay, Notes, Instagram, Gemini, Google, WhatsApp, Photos, Phone, Messages, YouTube and Camera](images/ember-dark.png)
+
+**[Download the signed APK](https://github.com/Dibash444/ColorOS-17-Dark-Icon-Pack/releases/latest/download/Ember-Dark-2.5.apk)** · [Release notes and checksum](https://github.com/Dibash444/ColorOS-17-Dark-Icon-Pack/releases/latest) · [Browse all 5,496 icons](icons.txt)
+
+Ember Dark is an unofficial community project for OPPO phones running ColorOS 17. The app requires Android 8.0 or later and a launcher that supports third-party icon packs.
+
+## Apply the icon pack on ColorOS 17
+
+1. Download and install **Ember-Dark-2.5.apk** from the release above.
+2. Touch and hold an empty area on your home screen, then open **Icons**.
+3. Select **Ember Dark** and tap **Apply**.
+
+If one app still shows its original icon, touch and hold the app, choose **Edit**, then tap the pencil on its icon. Pick a replacement from the alphabetical grid and tap **Save**. Menu names can vary by launcher version.
+
+## Icon gallery
+
+![ColorOS 17 dark icon pack gallery showing 24 apps including Gmail, Drive, Find Hub, Spotify, Telegram, Google Photos, Flipkart and TechiBee Tweaks](images/icon-gallery.png)
+
+Open Ember Dark to search by name. Tap any result to preview it or save a PNG. The gallery includes alternate designs, so the icon count is larger than the number of distinct apps.
+
+## Request a missing icon
+
+[Open an issue](https://github.com/Dibash444/ColorOS-17-Dark-Icon-Pack/issues/new) with the app name and its Google Play link or Android package name. If the icon already exists but does not apply automatically, include your phone model and ColorOS version.
+
+This repository hosts the APK, previews and icon index. Ember Dark is independent of OPPO. App names and logos belong to their respective owners.
