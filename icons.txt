@@ -2,6 +2,7 @@ A 1dm
 A 1gallery
 A 2fas Auth
 A 3d Geeks
+5paisa Alpha
 A 70mai
 A 7 Eleven
 A Better Camera
@@ -203,6 +204,7 @@ Among Us Alternative 2
 Among Us Alternative 3
 Ampere
 Amplify
+Amul Shop
 Anadolu Agency
 Anadolu University
 Analytics
@@ -278,9 +280,11 @@ Aqua Mail
 Ar Doodle
 Ar Zone
 Aramex
+Arc Player
 Arc Search
 Arc Search Alternative 1
 Arcade Games
+Arcticons
 Arcticons You Icons
 Ard Mediathek
 Area Codes
@@ -290,10 +294,12 @@ Ares Dark Icons
 Ares Icons
 Ares Light Icons
 Argos
+Arivu
 Arknights
 Arlo Secure
 Aroundme
 Arrow
+Arrow Puzzle
 Artcanvas
 Arte Tv
 Artifact
@@ -322,10 +328,12 @@ Atlanta Y
 Atm Milano
 Atmosphere
 Atomas
+Atomberg Home
 Atomic Wallet
 Atresplayer
 Att
 Atvtools
+AU 0101
 Au Disaster Measures
 Au Pay
 Audacy
@@ -546,7 +554,9 @@ Bibit
 Bible Is
 Bidv Smart Banking
 Big Font
+bigbasket
 Bikemap
+BikeWale
 Bili Roaming
 Bilibili
 Bilibili Blue
@@ -560,6 +570,7 @@ Birbank
 Birdnet
 Bit Mobility
 Bitaksi
+BitChord
 Bitcoin Wallet
 Bitcoin Wallet Dev
 Bitdefender
@@ -621,6 +632,7 @@ Bni Sms Banking
 Bnp Paribas Go Mobile
 Bob World
 Bobby Approved
+BOBCARD
 Boc Bank Of China
 Boc Bank Of China Hk
 Boc Pay
@@ -640,6 +652,7 @@ Booksy
 Booky
 Boom Beach
 Boomerang
+Boomplay
 Boorusama
 Boost For Reddit
 Boozt
@@ -700,6 +713,7 @@ Browser Alternative 7
 Browser Alternative 8
 Browser Alternative 9
 Browser Beta
+BSEIndia
 Bsi
 Bsplayer
 Bualuang Mbanking
@@ -725,16 +739,20 @@ Busuu
 Busybox
 Busybox Jr
 Buxfer
+Buyhatke
 Buzzfire
 Bvg Fahrinfo
 Bybit
 Byu
+C16图标包
 C6 Bank
 C A
 C Void Watch Face
 Cabify
 Cablevision Flow
 Cache Cleaner
+Caelus
+Caelus Duotone
 Cainiao
 Caixa
 Caixa Bank
@@ -899,7 +917,9 @@ Carteiro
 Cartola Fc
 Carwale
 Casas Bahia
+Cashew
 Cashi
+CashKaro
 Casper
 Cast Receiver
 Castbox
@@ -911,6 +931,7 @@ Cbs Sports
 Ccleaner
 Cdiscount
 Cdmx
+CDSL
 Ceneo
 Centrepoint
 Cerberus
@@ -1068,6 +1089,7 @@ Colorful Stage
 Colorize
 Columbia Bank
 Comet Ai Browser
+ComicDrive
 Commbank
 Commerzbank
 Como Llego
@@ -1222,6 +1244,7 @@ Deezloader
 Defender
 Degrees Of Lewdity
 Deku Deals
+Delhivery
 Deliveries
 Deliveroo
 Delivery Club
@@ -1247,6 +1270,7 @@ Device Info
 Device Policy
 Devrant
 Dex Offline
+Dhan
 Dhgate
 Dhl
 Dia
@@ -1313,6 +1337,7 @@ Dmss
 Dne Digital
 Dns Changer
 Dns Speed Test
+Doc Scanner
 Dockwalls
 Docs Alternative 1
 Docs Alternative 2
@@ -1390,6 +1415,7 @@ Dropbox Alternative 2
 Dropbox Autosync
 Dropbox Paper
 Droper
+Droplert
 Dropple
 Drops Language
 Drupe Dialer
@@ -1469,6 +1495,7 @@ Eko
 Element Secure Messenger
 Eleven Reader
 Eleven Street
+ElevenLabs
 Els
 Emag
 Email
@@ -1480,6 +1507,7 @@ Email Alternative 5
 Email Alternative 6
 Email Es
 Emby
+Emerge
 Emergency
 Emirates
 Emochi
@@ -1513,6 +1541,7 @@ Eset Security Antivirus
 Espn
 Espn Cricinfo
 Espn Ffl
+Essentials
 Estacio
 Esteem
 Etmoney
@@ -1540,16 +1569,20 @@ Evrything Glass Widget
 Ewa English
 Ex Dialer
 Ex Kernel Manager
+ExamPrepKaro
 Excel
 Excel Alternative 1
 Excel Alternative 2
 Exercise Timer
+Exness Go
 Expedia
+Expense Manager
 Expensify
 Experian
 Express
 Express Vpn
 Expressive Watchface
+exteraGram
 Exyu Radio
 Eye Filter
 Ezviz
@@ -1723,6 +1756,7 @@ Florisboard
 Flow
 Flow Google
 Flow · Hyper
+Flow Red
 Flud
 Fluid Ng
 Fluid Simulation
@@ -1799,6 +1833,7 @@ Forza Football
 Fotmob
 Fotonica
 Fotor
+foundit (Monster)
 Four Shared
 Fourpda
 Foursquare
@@ -1819,6 +1854,7 @@ Free Download Manager
 Free Fire
 Free Fire Alternative 1
 Free Fire Alternative 2
+Free Hepta
 Freebox
 Freecell
 Freecharge
@@ -2044,6 +2080,7 @@ Gta Ct
 Gta Lcs
 Gta Lll
 Gta Sa
+GTA V Patched
 Gta Vc
 Gtask
 Guiabolso
@@ -2097,10 +2134,12 @@ Helium
 Hello Bank
 Hello Network
 Hello Pagibig
+HelloBPCL for Business
 Hellofresh
 Helo
 Help
 Hema
+HemNxt
 Hepsiburada
 Hepta Icons
 Hera Dark Icons
@@ -2208,6 +2247,7 @@ Ifood
 Ifruit
 Ifttt
 Ifunny
+iGlass Icons
 Igpsport
 Igranth
 Iheartradio
@@ -2244,6 +2284,7 @@ iMobile
 Imoo
 Implayer
 Imss Digital
+Inalsa Connect
 Inbody
 Inbrowser
 Inbrowser Beta
@@ -2252,8 +2293,10 @@ Indeed
 Indiabulls Dhani
 Indian Express
 IndianOil ONE
+INDIE
 Indmoney
 Indrive
+IndSMART
 Indusind Bank
 Infakt
 Infinite Flight
@@ -2313,6 +2356,9 @@ Ipeach Round
 Ipear
 Ipear Round
 Ipn
+IPO Ji
+IPO Premium
+IPOwiz
 Iptv Player
 Iptv Pro
 Iqiyi Video
@@ -2320,6 +2366,7 @@ IR Remote
 Ir Remote · Hyper
 Irccloud
 IRCTC Rail Connect
+IRIS by YES BANK
 Iron Marines
 Iscep
 Ishredder
@@ -2373,6 +2420,7 @@ Jiocinema
 Jiocloud
 JioHotstar
 Jiomags
+JioMart
 Jiomusic
 Jionews
 Jiosphere
@@ -2388,10 +2436,12 @@ Joox Music
 Jotter Pad
 Journal
 Journey
+Jovi
 Joyn
 Joyride
 Jt Express
 Jumia
+Jupiter
 Just Video Player
 Justpark
 Justwatch
@@ -2435,6 +2485,7 @@ Keepsafe Applock
 Keeta
 Kekanto
 Kernel Auditor
+KernelSU-Next
 Keyboard
 Keys
 Keys Cafe
@@ -2460,6 +2511,7 @@ Kinnu
 Kino
 Kinopoisk
 Kinscreen
+Kiran Studies
 Kitchen Stories
 Kite
 Kivra
@@ -2486,6 +2538,7 @@ Koo
 Kookmin Bank
 Korail Talk
 Kore
+Kotak811
 Kotak Bank
 Kotatsu
 Kraken Crypto
@@ -2517,6 +2570,7 @@ La Fitness
 La Liga
 Laban Dictionary
 Laban Key
+lagguywallpapers
 Laguna Beach Parking
 Lalamove
 Landbank
@@ -2618,11 +2672,13 @@ Letterboxd
 Letyshops
 Lezhin Comics
 Lezyne Led Ally
+LG gram Link
 Lg Soundbar
 Lg Thinq
 Lg Tone Free
 Libby
 Libre Torrent
+LibrePods
 Libretube
 Lichess
 Lidl
@@ -2735,6 +2791,7 @@ Magis Tv
 Magis Tv Mobile
 Magisk Manager
 Magnifier
+Mahamobile Plus
 Mahjong Microsoft
 Mahjong Soul
 Mail Com
@@ -2872,6 +2929,8 @@ Meu Alelo
 Meu Inss
 Meu Isaac
 Mewe
+Mezo SMS
+MFCentral
 Mhplus
 Mi Banco Chile
 Mi Band Tools
@@ -2901,6 +2960,7 @@ Milan News
 Miles
 Milight
 Milight Round
+Millions
 Mina Paket
 Mind Space
 Minecraft
@@ -2912,6 +2972,7 @@ Minminguard
 Mint
 Miplus
 Miplus Round
+MirAIe
 Mirror
 Missiles
 Mister Fantasy
@@ -3110,9 +3171,11 @@ My Vnpt
 My Vodafone
 My Xl
 My Zong
+MyAudiocular
 Mybroker
 myCAMS
 Mycanal
+MyCards
 Myiute
 Myntra
 Myprotein
@@ -3131,6 +3194,7 @@ Namida
 Napster
 Naptime
 Naranja X
+Narwal
 Nascar
 National Bank Of Canada
 National Bank Of Kuwait
@@ -3225,6 +3289,7 @@ Nimo Tv
 Nine Cut
 Nine Email Calendar
 Ninegag
+Ninja VPN
 Nintendo Ds
 Nintendo Music
 Nintendo Store
@@ -3307,6 +3372,7 @@ Npr
 Nrg Player
 Ns
 Nsd
+NSEIndia
 Nu Nl
 Nubank
 Nulls Brawl Stars
@@ -3428,6 +3494,7 @@ Onepro Liquid
 Onepro Round
 Onepro White
 Onepro You
+OneScore
 Onesync
 Oneui Theme Installer
 Oneweather
@@ -3471,6 +3538,7 @@ Organizze
 Oriental Bank
 Orientation Control
 Oriflame
+Origin Health
 Origins
 Orion Store
 Orlen Pay
@@ -3495,6 +3563,7 @@ Outlook Alternative 2
 Outlook Alternative 3
 Outlook · Hyper
 Over
+Overcast
 Overdrop
 Overlay
 Ovo
@@ -3540,6 +3609,7 @@ Pathpix Zen
 Patisserie Gheysen
 Patreon
 Pawn Stars
+Pawxy
 Pay
 Pay4fun
 Pay By Phone
@@ -3821,6 +3891,7 @@ Ppsspp Gold
 Ppuma
 Practo
 Pravoslaven Kalendar
+Precize
 Premier League
 Premiere Rush
 Preply
@@ -3849,6 +3920,7 @@ Privatevpn
 Product Hunt
 Progression
 Progressive
+ProLearn
 Promodescuentos
 Promoqui
 Proshot
@@ -3903,6 +3975,7 @@ Quadpay
 Quadratic Equation Solver
 Quantum
 Quark Browser
+Quetta
 Quick Measure
 Quick Memo
 Quick Notes
@@ -3958,11 +4031,14 @@ Rastreio Black
 Rave
 Rbc Mobile
 Rbc Wallet
+RBL MyBank
+RBL MyCard
 Rbx Catalog Notifier
 Readera
 Real Chess
 Real Cricket 24
 Real Madrid
+realme UI 7.0
 Rebel
 Rebtel
 Rebuy
@@ -4024,6 +4100,7 @@ Revolution Idle
 Rewards
 Rflex Io
 Rigoletto Icons
+Riise
 Rimusic
 Ring
 Ringcentral
@@ -4031,6 +4108,7 @@ Ringconn
 Ringgo
 Ringtone Maker
 Riot Games
+RiPlay
 Ripley
 Rituals Cosmetics
 Rmalls Plus
@@ -4085,6 +4163,7 @@ Safety · Hyper
 Sage Hr
 Sahibinden
 Sahl Pay
+SAI
 Sainsburys Smartshop
 Salcobrand
 Saldo Tuc
@@ -4112,6 +4191,7 @@ Scalapay
 Scan
 Scanbot
 Scanner 3d
+Scapia
 School Agenda
 School Bell
 Schwab
@@ -4223,6 +4303,7 @@ Showtime Anytime
 Shpock
 Shuffles
 Shuttle Plus
+Shyam Institute Online Classes
 Sicredi
 Sideactions
 Signal
@@ -4240,6 +4321,7 @@ Simple Gallery
 Simple Radio
 Simple Reboot
 Simple Unrar
+Simple View
 Simple Voice Recorder
 Simplenote
 Simplified Gradient Icons
@@ -4347,6 +4429,7 @@ Sonic Forces
 Sonos
 Sony Album
 Sony Liv
+Sony LIV
 Sony Movies
 Sony Music
 Sony Music Walkman
@@ -4459,6 +4542,7 @@ Sticker Ly
 Sticky Pins
 Stitcher
 Stocard
+StockEdge
 Stopanska Banka
 Stori
 Stories
@@ -4537,6 +4621,7 @@ Syncthing
 Synergy
 Synonym
 Syrup Wallet
+System Engine
 Sz De
 T Map
 T Mobile
@@ -4596,6 +4681,7 @@ Td Bank
 Team Instinct
 Team Mystic
 Team Valor
+TeamPixel
 Teams Alternative 1
 Teams Alternative 2
 Teamspeak
@@ -4760,6 +4846,7 @@ Timbre
 Timecap
 Timely
 Timemark Camera
+Times Prime
 Timespread
 Timestamp Camera
 Timetune
@@ -4863,6 +4950,7 @@ Traveloka
 Travis
 Trebedit
 Trello
+Trendlyne
 Trendyol
 Trenitalia
 Trenord
@@ -5011,6 +5099,7 @@ Vakifbank
 Vanced Manager
 Vanguard
 Varagesale
+Varsity
 Vault
 Vdm
 Veezie St
@@ -5150,6 +5239,7 @@ Wallcraft
 Wallet
 Wallet Bb
 Walley
+Wallfever
 Walli Wallpapers
 Wallmax
 Walloid
@@ -5464,6 +5554,7 @@ Zeep Life
 Zelle
 Zello
 Zen
+Zen Lyfe
 Zendesk
 Zenge
 Zenly
